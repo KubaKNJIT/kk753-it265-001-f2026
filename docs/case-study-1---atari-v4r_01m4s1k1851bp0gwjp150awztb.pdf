@@ -1,0 +1,1302 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 612. 792.]
+/Annots [
+<</Type /Annot /Subtype /Link /Rect [42. 667. 435.7999999999999545 654.] /Border [0 0 0] /A <</S /URI /URI (https://courses.ethereallab.app/assignment/v4/IT265-001-F2026/case-study-1-atari/kk753) >> >>
+<</Type /Annot /Subtype /Link /Rect [42. 641. 471.5999999999997954 628.] /Border [0 0 0] /A <</S /URI /URI (https://courses.ethereallab.app/assignment/v4/IT265-001-F2026/case-study-1-atari/grading/kk753) >> >>
+]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 4655
+>>
+stream
+0.200025 w
+0 G
+BT
+/F2 19 Tf
+21.8499999999999979 TL
+0 g
+42. 748. Td
+(Case Study 1 - Atari) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+42. 724. Td
+(Student submission) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0 g
+42. 706. Td
+(Assignment revision: 5 | Maximum points: 10 | Student: kk753 | Submitted:) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0 g
+42. 694. Td
+(2026-10-12T21:51:35.685Z | Submission revision: 294 | Receipt:) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0 g
+42. 682. Td
+(v4r_01M4S1K1851BP0GWJP150AWZTB | Exported: 2026-10-12T21:51:39.615Z) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0 g
+42. 670. Td
+(Worksheet link) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. 0.294 0.588 rg
+42. 657. Td
+(https://courses.ethereallab.app/assignment/v4/IT265-001-F2026/case-study-1-atari/kk753) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0. g
+42. 644. Td
+(Grading link) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. 0.294 0.588 rg
+42. 631. Td
+(https://courses.ethereallab.app/assignment/v4/IT265-001-F2026/case-study-1-atari/grading/kk753) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0. g
+42. 618. Td
+(AI disclosure: Completed; 1 entry; 0 declared AI use; 1 declared no AI use; policy v1) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0. g
+42. 596. Td
+(Game Overview) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0. g
+42. 571. Td
+(Game details) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+48. 554. Td
+(Response prompt) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 539. Td
+(Identify the game: title, developer, publisher, original platform, genre, and release date. Note) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 526. Td
+(the version you played if different.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+54. 513. Td
+(Submitted response) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 498. Td
+(The original Donkey Kong was a Nintendo title released as an arcade game in japan. It was a platforming game) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 485. Td
+(featuring "Jump-man" as the playable character and "Donkey Kong" as the main antagonist. The version I played was) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 472. Td
+(an emulated Atari 2600 version which lacked the complete 4 stages.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0. g
+42. 444. Td
+(History and industry) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+48. 427. Td
+(Response prompt) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 412. Td
+(Explain the historical context of the release and where the game fit in the industry at that) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 399. Td
+(time.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+54. 386. Td
+(Submitted response) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 371. Td
+(Around this era of game releases, the most popular were space shooters and maze traversal games. Nintendo made a) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 358. Td
+(game that was completely out of the loop. It was the start of making platformers truly a viable genre of games that) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 345. Td
+(people would be invested into. The introduction of 4 different stages to play through was also a fairly foreign concept.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 332. Td
+(There was a story to the characters, context as to why who you're playing is going through the struggles displayed on) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 319. Td
+(screen.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0. g
+42. 291. Td
+(Contemporary comparison) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+48. 274. Td
+(Response prompt) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 259. Td
+(Compare the game with a similar game from the same period, explaining a meaningful) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 246. Td
+(design similarity or difference.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+54. 233. Td
+(Submitted response) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 218. Td
+(A game that was popular around this time period was pac-man \(1980\). Pac-man was another game where you have a) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 205. Td
+(protagonist maneuvering through an environment to avoid being game ended. However Donkey Kong had a humanoid) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 192. Td
+(character who had an actual objective, save the woman being held captive by a gorilla. Instead of having full range of) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 179. Td
+(movement, "Jump-man" was bound by gravity. You had to jump around the platforms and climb ladders to evade barrels) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 166. Td
+(and flaming balls.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0. g
+42. 138. Td
+(Gameplay Mechanics And Level Design) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0. g
+42. 113. Td
+(Core gameplay mechanics) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+42. 22. Td
+(Learn Worksheet V4 submission | Page 1 of 4) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 612. 792.]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 5201
+>>
+stream
+0.200025 w
+0 G
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+48. 748. Td
+(Response prompt) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 733. Td
+(Explain how the core actions and rules shape a recurring player decision. Support the) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 720. Td
+(explanation with a gameplay example.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+54. 707. Td
+(Submitted response) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 692. Td
+(The actions you have are to jump and climb, rules are don't get hit by any foreign object thats being literally thrown your) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 679. Td
+(way. Donkey Kong will consistently throw a barrels down the platforms, however they will move as they please. The) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 666. Td
+(very first barrel will explode near your starting point and spawn a flaming ball that will also motivate you to keep moving) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 653. Td
+(because there are now flaming balls chasing you. If you don't time your jumps, or don't take a ladder at a correct time) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 640. Td
+(one of those two things will make contact with you and fail.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0. g
+42. 612. Td
+(Level design) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+48. 595. Td
+(Response prompt) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 580. Td
+(Explain how the layout, obstacles, or progression affect a player decision or challenge. Use) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 567. Td
+(a specific example.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+54. 554. Td
+(Submitted response) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 539. Td
+(The layout is very rudimentary, 4 platforms and some ladders connecting them. Barrels and fireballs can also utilize) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 526. Td
+(these ladders and gaps, but only you can jump and also descend if needed. The player has to choose in any given) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 513. Td
+(moment if they have more options to keep progressing up through the platforms, or give themselves some space by) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 500. Td
+(descending.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0. g
+42. 472. Td
+(Graphic And Audio Design) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0. g
+42. 447. Td
+(Visual design) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+48. 430. Td
+(Response prompt) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 415. Td
+(Explain how a visual design choice affects the experience or communicates information) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 402. Td
+(during play. Use a specific example.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+54. 389. Td
+(Submitted response) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 374. Td
+(At the start of every run, Donkey Kong will bang on his chest and then toss a barrel that takes the shortest path to set) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 361. Td
+(the start point ablaze. This design choice on its own was a very unique way to start of a game, you see a character) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 348. Td
+(getting amped up and immediately take action. This is a clear indicator that the player has to start making moves now) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 335. Td
+(before they fail with no points to their name. There are also ladders that are missing rungs, indicating to the player you) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 322. Td
+(cannot take this path to climb up, however they do allow for barrels to drop from that direction.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0. g
+42. 294. Td
+(Sound design) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+48. 277. Td
+(Response prompt) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 262. Td
+(Explain how music, sound effects, or their absence affect the experience or communicate) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 249. Td
+(information during play. Use a specific example.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+54. 236. Td
+(Submitted response) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 221. Td
+(The most notable sound design thats consistent through all versions I've encountered is the sound of Jump-man) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 208. Td
+(clearing a barrel. The sound indicates to the player you have overcame an obstacle, however if the barrel decides its) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 195. Td
+(your time then you will also hear the sound of doom and despair followed by being at the bottom of the stage again.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0. g
+42. 167. Td
+(Narrative And Storytelling) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0. g
+42. 142. Td
+(Narrative and setting) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+48. 125. Td
+(Response prompt) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 110. Td
+(Explain how the setting and story relate to play. Describe key events if present, or explain) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 97. Td
+(the effect of a limited or absent story.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+54. 84. Td
+(Submitted response) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 69. Td
+(Being one of the first "retro" games to feature some context, Donkey Kong has Pauline \(the caricature of a woman at) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+42. 22. Td
+(Learn Worksheet V4 submission | Page 2 of 4) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 612. 792.]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 5469
+>>
+stream
+0.200025 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 748. Td
+(the top standing alongside Donkey Kong\) hostage and Jump-Man has to make his way up to save her. This gives the) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 735. Td
+(feeling of you are playing a hero, and the gorilla is a mean guy who abducts people who is not above throwing stuff at) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 722. Td
+(people who intend on getting in his way. There is no explanation on what the stage changes are about but the story is) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 709. Td
+(the exact same, climb up and save Pauline.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0. g
+42. 681. Td
+(Character development) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+48. 664. Td
+(Response prompt) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 649. Td
+(Explain how character development relates to gameplay, or how limited or absent) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 636. Td
+(development affects the experience.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+54. 623. Td
+(Submitted response) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 608. Td
+(There is no visible character development, just a simple minded goal with not so simple obstacles in the way. The) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 595. Td
+(repetitive, unchanging state of the character makes the experience feel like you really have to get to know the game to) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 582. Td
+(progress through those stages. It's not about powering up, it's about the player knowing how to work through the game.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0. g
+42. 554. Td
+(Impact And Reception) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0. g
+42. 529. Td
+(Reception) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+48. 512. Td
+(Response prompt) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 497. Td
+(Summarize the critical and player reception using identifiable reviews or feedback.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 484. Td
+(Distinguish release-era reception from later reactions.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+54. 471. Td
+(Submitted response) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 456. Td
+(A review I was able to find posted on Reddit was made by Metal Magazine. The July 1982 issue reviewing Donkey) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 443. Td
+(Kong has a very cartoonish display and text that summarizes to: the game is different and brings more to the table than) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 430. Td
+(the usual "tedious tests of hand eye coordination." From what it seems, this notion was shared throughout all reviews) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 417. Td
+(that came out in America around 1982 when the American companies were able to release ports for the American) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 404. Td
+(gaming fanbase.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0. g
+42. 376. Td
+(Industry and cultural impact) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+48. 359. Td
+(Response prompt) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 344. Td
+(Explain the game's industry impact and cultural significance using research. Avoid claiming) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 331. Td
+(influence that the sources do not establish.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+54. 318. Td
+(Submitted response) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 303. Td
+(According to that review from the July 1982 issue of Metal Magazine, the game fundamentally adjusted the outlook on) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 290. Td
+(games and the viability of platforming as a genre in the industry. The review goes into deeper detail on how it takes the) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 277. Td
+(classic stories of  King Kong and Don Quixote and partially flips them on their head, with a line stating, "It disturbs me) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 264. Td
+(that the creator of the game made Kong the architect of this wasteland. Kong was once the victim of mans relentless) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 251. Td
+(technology. However, Donkey Kong seems to suggest that the inmates are running the asylum." Though I don't fully) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 238. Td
+(understand the comparison at the end, its clear at people who've played the game were invested into the platforming) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 225. Td
+(genre, and also the idea that there is some form of depth to the characters on screen.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0. g
+42. 197. Td
+(Reflection) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0. g
+42. 172. Td
+(Fun and experience) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+48. 155. Td
+(Response prompt) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 140. Td
+(Explain what made the game enjoyable or frustrating for you, using a gameplay example.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+54. 127. Td
+(Submitted response) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 112. Td
+(The most frustrating part was just game emulating latencies and inconsistencies. The controls don't translate well and) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 99. Td
+(not all the stages were available to me. Overall, it's a very fun game. Even after the 40 years that its been around it still) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 86. Td
+(holds its ground. It may seem rudimentary now from its mechanics to its somewhat of a story, but the story is noticeable) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 73. Td
+(and the mechanics are easy to get into.) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+42. 22. Td
+(Learn Worksheet V4 submission | Page 3 of 4) Tj
+ET
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 612. 792.]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 1467
+>>
+stream
+0.200025 w
+0 G
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0. g
+42. 748. Td
+(Learning and research) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+48. 731. Td
+(Response prompt) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 716. Td
+(Reflect on what this case study taught you and how easy or difficult it was to find) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+48. 703. Td
+(dependable information.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0. g
+54. 690. Td
+(Submitted response) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 675. Td
+(The case study helped me look more into sound and visual design. It's easy to look at modern games and acknowledge) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 662. Td
+(the art with the utility that exists in the modern day. But with something like Donkey Kong it's a bit more nuanced, the) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 649. Td
+(visuals won't blow you away but they are still phenomenal in what they portray. It taught me to look just a bit closer at) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 636. Td
+(the meaning of a design choice. When it came to looking for evidence it wasn't the hardest, but there are a lot of very) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 623. Td
+(opinionated posts including the reddit thread I looked through to find older reviews. Finding a good copy of a review of a) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+54. 610. Td
+(game in 1980 is not an easy task.) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+42. 22. Td
+(Learn Worksheet V4 submission | Page 4 of 4) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R ]
+/Count 4
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 11 0 R
+/F2 12 0 R
+/F3 13 0 R
+/F4 14 0 R
+/F5 15 0 R
+/F6 16 0 R
+/F7 17 0 R
+/F8 18 0 R
+/F9 19 0 R
+/F10 20 0 R
+/F11 21 0 R
+/F12 22 0 R
+/F13 23 0 R
+/F14 24 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+25 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261012175139-04'00')
+>>
+endobj
+26 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 27
+0000000000 65535 f 
+0000017861 00000 n 
+0000019701 00000 n 
+0000000015 00000 n 
+0000000544 00000 n 
+0000005251 00000 n 
+0000005356 00000 n 
+0000010609 00000 n 
+0000010714 00000 n 
+0000016235 00000 n 
+0000016341 00000 n 
+0000017936 00000 n 
+0000018062 00000 n 
+0000018193 00000 n 
+0000018327 00000 n 
+0000018465 00000 n 
+0000018589 00000 n 
+0000018718 00000 n 
+0000018850 00000 n 
+0000018986 00000 n 
+0000019114 00000 n 
+0000019241 00000 n 
+0000019370 00000 n 
+0000019503 00000 n 
+0000019605 00000 n 
+0000019954 00000 n 
+0000020040 00000 n 
+trailer
+<<
+/Size 27
+/Root 26 0 R
+/Info 25 0 R
+/ID [ <04ABA36A8CECDCDD0A03203B3253A844> <04ABA36A8CECDCDD0A03203B3253A844> ]
+>>
+startxref
+20144
+%%EOF
