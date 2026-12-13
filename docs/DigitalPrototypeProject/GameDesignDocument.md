@@ -7,7 +7,7 @@ A game design document is a blueprint from which a game is to be built. As such,
 Overview
 Game Concept
 
-An pixel art Turn Based RPG where the players work through a dungeon, grab whatever items they can, and end up with more gold than other party members.
+An pixel art Turn Based RPG where the players work through a dungeon, grab whatever items they can, and end up with more gold than other party members. Getting the most gold gives you MVP points that will carry over through the levels for a final score board and it also allows the MVP of the level to get a legendary item suited to them for the next levels to come. 
 
 Genre
 
