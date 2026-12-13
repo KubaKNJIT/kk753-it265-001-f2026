@@ -7,7 +7,7 @@ A game design document is a blueprint from which a game is to be built. As such,
 Overview
 Game Concept
 
-An 8 Bit Turn Based RPG where the players work through a dungeon, grab whatever items they can, and end up with more gold than other party members.
+An pixel art Turn Based RPG where the players work through a dungeon, grab whatever items they can, and end up with more gold than other party members.
 
 Genre
 
@@ -52,7 +52,8 @@ To have fun experimenting with different items and to put friends into situation
 
 Play Flow
 
-How does the game flow for the game player? Constant strategizing with other players on how to organize and spend resources. Then strategizing on how to overcome an encounter.
+How does the game flow for the game player? 
+Constant strategizing with other players on how to organize and spend resources. Then strategizing on how to overcome an encounter.
 
 Mechanics
 
@@ -67,7 +68,8 @@ How does the physical universe work?
 Movement
 Objects
 
-How to pick them up and move them? There are item cards that will flash on the screen after finishing a fight, those are the only real objects apart from what appears in a shop, also as cards.
+How to pick them up and move them? 
+There are item cards that will flash on the screen after finishing a fight, those are the only real objects apart from what appears in a shop. 
 
 Actions
 
@@ -81,7 +83,8 @@ If there is combat or even conflict, how is this specifically modeled? There are
 
 Economy
 
-What is the economy of the game? How does it work? Players collect gold of killing enemies, it can only be spent at the shop or all the way post final fight for a legendary weapon at the expense of all their current gold.
+What is the economy of the game? How does it work? 
+Players collect gold of killing enemies, it can only be spent at the shop or all the way post final fight for a legendary weapon at the expense of all their current gold. If a player team kills somebody they shouldn't get their gold, they just killed their team mate. 
 
 Screen Flow
 
@@ -96,8 +99,8 @@ Most options are in combat, how to hit and who to hit being the most crucial. In
 Replaying and Saving.
 
 Replay and Savings
+Throughout the game the players should progress through three levels. After progressing one level the highest earning player can spend all their gold on a legendary weapon while everyone else loses half their gold value going into the next level. This allows the player to still have a reasonable range of gold to catch up in while still giving others a head start on getting their legendary item. 
 Cheats and Easter Eggs
-
 N/A
 
 The Story, Setting, and Character
@@ -143,6 +146,7 @@ The top half of the screen will be where the party is (on the left) and the enem
 Control System
 
 How does the game player control the game? What are the specific commands?
+The characters are purely controlled by selecting actions on the hud that is present on the bottom of the screen. 
 
 Audio, Music, Sound Effects
 Help System
