@@ -166,3 +166,19 @@ Network requirements
 Game Art
 
 Key assets, how they are being developed. Intended style.
+
+Technical
+
+Target Hardware
+Any Device with a browser and can set up a web socket
+
+Development Hardware and Software (including game engine)
+Utilized HTML5, JavaScript, and CSS
+
+Network requirements
+
+Game Art
+png files of pixel art
+Key assets, how they are being developed. Intended style.
+
+Source: cs.unc.edu
