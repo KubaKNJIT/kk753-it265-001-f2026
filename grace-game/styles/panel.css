@@ -1,0 +1,200 @@
+#panel {
+  background: var(--panel);
+  border: 4px solid var(--line);
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 10px;
+}
+
+.turn-heading {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.option-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.option-grid button {
+  text-align: left;
+  padding: 6px 12px;
+  line-height: 1.25;
+}
+
+.option-grid small {
+  display: block;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.emotes {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--dim);
+}
+
+.emotes button {
+  min-height: 36px;
+  font-size: 14px;
+  padding: 0 10px;
+  background: #c9b996;
+}
+
+#combat-log {
+  height: 130px;
+  overflow-y: auto;
+  margin: 10px 0 0;
+  padding: 6px 8px;
+  list-style: none;
+  font-size: 15px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+#combat-log li {
+  padding: 1px 0;
+}
+
+#combat-log .player {
+  color: #9fd4ff;
+}
+
+#combat-log .enemy {
+  color: #ff9b8f;
+}
+
+#combat-log .system {
+  color: var(--accent);
+}
+
+#combat-log .gold {
+  color: #ffe27a;
+}
+
+#combat-log .gamble {
+  color: #e4a8ff;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 10px;
+}
+
+.card {
+  border: 3px solid var(--line);
+  border-radius: 6px;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.14);
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.card .row button,
+.card select {
+  min-height: 38px;
+  font-size: 14px;
+  padding: 0 10px;
+}
+
+.hp-bar {
+  height: 8px;
+  background: #000000;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.hp-bar-fill {
+  display: block;
+  height: 100%;
+  background: var(--good);
+}
+
+.action-badge {
+  display: inline-block;
+  font-size: 13px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 2px solid var(--line);
+  background: #2f5a34;
+  color: #d8ffdc;
+  width: fit-content;
+}
+
+.action-badge.spent {
+  background: #3a3122;
+  color: var(--dim);
+}
+
+.item-box {
+  font-size: 14px;
+  border-left: 4px solid var(--accent);
+  padding-left: 6px;
+}
+
+.item-box.gamble-item {
+  border-color: #c57bff;
+}
+
+.item-box.wrong-class {
+  border-color: var(--bad);
+  opacity: 0.85;
+}
+
+.loot-card {
+  max-width: 340px;
+  margin: 0 auto 12px;
+  text-align: center;
+  border: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: 14px;
+  background: rgba(0, 0, 0, 0.25);
+  animation: pop-in 0.5s;
+}
+
+@keyframes pop-in {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 10px 0;
+}
+
+td,
+th {
+  padding: 6px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.4);
+  text-align: left;
+}
+
+.legendary-offer {
+  margin: 12px 0;
+  padding: 12px;
+  border: 3px solid var(--accent);
+  border-radius: 6px;
+  background: rgba(242, 184, 75, 0.12);
+}
+
+.legendary-offer h3 {
+  margin: 0 0 6px;
+  color: var(--accent);
+  font-size: 18px;
+}
+
+.legendary-offer p {
+  margin: 0 0 10px;
+}

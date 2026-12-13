@@ -1,0 +1,109 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#2b2418, #17130c);
+  --panel: light-dark(#3a3122, #241e14);
+  --line: #000000;
+  --ink: #f5ecd9;
+  --dim: #c9b996;
+  --accent: #f2b84b;
+  --good: #6fe07a;
+  --bad: #ff6b5a;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.45 "Pixelify Sans", system-ui, sans-serif;
+  overflow-x: clip;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 14px 12px 28px;
+}
+
+h2 {
+  font-size: 22px;
+  margin: 0 0 8px;
+  color: var(--accent);
+}
+
+button,
+select {
+  font: inherit;
+  font-size: 16px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 3px solid var(--line);
+  border-radius: 6px;
+  background: var(--accent);
+  color: #21190c;
+  cursor: pointer;
+  box-shadow: 0 3px 0 var(--line);
+}
+
+button:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--line);
+}
+
+button:disabled,
+select:disabled {
+  opacity: 0.4;
+  cursor: default;
+  transform: none;
+}
+
+button:focus-visible,
+select:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+select {
+  background: #f5ecd9;
+}
+
+.alt {
+  background: #c9b996;
+}
+
+.on {
+  background: var(--good);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.muted {
+  color: var(--dim);
+  font-size: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

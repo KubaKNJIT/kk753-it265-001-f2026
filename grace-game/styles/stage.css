@@ -1,0 +1,89 @@
+#hud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+#location-label {
+  font-size: 20px;
+  color: var(--accent);
+}
+
+#gold-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+#end-run-btn {
+  min-height: 36px;
+  font-size: 14px;
+  padding: 0 10px;
+}
+
+#end-run-btn.warn {
+  background: var(--bad);
+}
+
+.chip {
+  border: 2px solid var(--line);
+  border-radius: 4px;
+  padding: 1px 8px;
+  background: var(--panel);
+  font-size: 15px;
+}
+
+.stage {
+  position: relative;
+  border: 4px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #000000;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+#qte-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.8);
+  cursor: pointer;
+  text-align: center;
+}
+
+#qte-overlay p {
+  margin: 0 0 6px;
+}
+
+.qte-bar {
+  position: relative;
+  height: 26px;
+  border: 3px solid #ffffff;
+  background: #2a1f3d;
+}
+
+.qte-zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: var(--accent);
+}
+
+.qte-marker {
+  position: absolute;
+  top: -6px;
+  bottom: -6px;
+  width: 6px;
+  margin-left: -3px;
+  background: #a46bff;
+  border: 1px solid #ffffff;
+}

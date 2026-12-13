@@ -1,0 +1,43 @@
+// Frontline classes (Swordsman, Bard) have double the HP of backline classes (Ranger, Mage).
+export const CLASSES = {
+  sword: {
+    name: "Swordsman",
+    role: "front",
+    color: "#ff4b3e",
+    hp: 36,
+    atk: 5,
+    def: 3,
+    abilities: ["strike", "sweep", "block"],
+    tip: "Frontliner · Holds the line in the front row",
+  },
+  bard: {
+    name: "Bard",
+    role: "front",
+    color: "#ffb02e",
+    hp: 32,
+    atk: 3,
+    def: 3,
+    abilities: ["strum", "rally", "jeer"],
+    tip: "Frontliner · Support tank with buffs, debuffs, and taunts",
+  },
+  ranger: {
+    name: "Ranger",
+    role: "back",
+    color: "#3fd06c",
+    hp: 18,
+    atk: 6,
+    def: 1,
+    abilities: ["aimed", "mark"],
+    tip: "Backliner (half HP) · Consistent single-target damage",
+  },
+  mage: {
+    name: "Mage",
+    role: "back",
+    color: "#b07bff",
+    hp: 16,
+    atk: 7,
+    def: 1,
+    abilities: ["spark"],
+    tip: "Backliner (half HP) · Staff decides AoE, big hits, or wild magic",
+  },
+};
